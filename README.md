@@ -1,5 +1,8 @@
 # IT-Kamianets 3D Engine: Unity Network
 
+> **Deprecated (November 2026).** No game uses this package. Multiplayer on the engine is [`3d-unity-net`](https://github.com/IT-Kamianets/3d-unity-net): a host-authoritative layer over Netcode for GameObjects with direct and Relay play, used by every Temnorid game. This repository stays for reference and gets no new work.
+
+
 `3d-unity-network` provides real-time multiplayer for the **IT-Kamianets 3D Engine** in Unity.
 
 It covers server-authoritative game state, player sync, lag compensation, and lobbies.
